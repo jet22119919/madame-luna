@@ -1,0 +1,8 @@
+{
+  "name": "madame-luna-nube",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "start": "node server.mjs" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "tiktok-live-connector": "^2.5.0", "ws": "^8.18.0" }
+}
